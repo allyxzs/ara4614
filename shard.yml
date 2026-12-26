@@ -1,0 +1,10 @@
+name: ara4614
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Electronic Sensors Curator — electronic sensors curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4614, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4614:
+    main: src/main.cr
