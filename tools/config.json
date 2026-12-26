@@ -1,0 +1,33 @@
+{
+ "n": 4614,
+ "name": "Electronic Sensors Curator",
+ "function": "electronic sensors curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffd6a5",
+ "layout": "dial",
+ "port": 46140,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  25.5,
+  3.19,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (sensor experiments)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"12\" fill=\"#ffd6a5\"/><path d=\"M60 34 a26 26 0 0 1 18 18 M60 20 a40 40 0 0 1 28 28 M60 86 a26 26 0 0 1 -18 -18 M60 100 a40 40 0 0 1 -28 -28\" fill=\"none\" stroke=\"#ffd6a5\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
